@@ -1,0 +1,5 @@
+Img=Image.open(Imgpath)
+image1=Image.open("C:\\one plus\\product\\10007.png")
+im1=ImageTk.PhotoImage(image1)
+button=tk.Button(s,image=im1,fg='black')
+button.place(x=20,y=50)
